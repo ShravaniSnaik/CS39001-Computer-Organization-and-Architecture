@@ -1,0 +1,14 @@
+`timescale 1ns / 1ps
+//////////////////////////////////////////////////////////////////////////////////
+// GROUP NO. 33
+//23CS1002   23CS30051
+//ANANYA MONDAL  ;    SHRAVANI NAIK
+//////////////////////////////////////////////////////////////////////////////
+
+module pc_inc(
+    input wire [31:0] PC,
+    output wire [31:0] NPC
+);
+    assign NPC = PC + 32'd1;   // Increment PC by 4 (typical in processors)
+endmodule
+
